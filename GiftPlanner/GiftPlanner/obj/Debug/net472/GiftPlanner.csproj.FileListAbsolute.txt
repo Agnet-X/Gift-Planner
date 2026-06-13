@@ -1,0 +1,12 @@
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\bin\Debug\net472\GiftPlanner.exe.config
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\bin\Debug\net472\GiftPlanner.exe
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\bin\Debug\net472\GiftPlanner.pdb
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.csproj.AssemblyReference.cache
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.AssemblyInfoInputs.cache
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.AssemblyInfo.cs
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.csproj.CoreCompileInputs.cache
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.exe
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.pdb
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.Forms.AddEditGiftForm.resources
+C:\Users\Abdul\Downloads\GiftPlanner\GiftPlanner\obj\Debug\net472\GiftPlanner.csproj.GenerateResource.cache
